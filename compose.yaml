@@ -1,0 +1,9 @@
+ services:
+  yt-downloader-container:
+    image: ubuntu:22.04
+    container_name: yt-downloader-container
+    tty: true
+    volumes:
+      - ./host-data:/data
+      - ./scripts:/scripts
+    working_dir: /data
